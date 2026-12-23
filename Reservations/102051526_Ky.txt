@@ -1,0 +1,20 @@
+======== ONII-CHAN'S HOTEL CUSTOMER RECEIPT =======
+CUSTOMER DETAILS
+Name			:   Ky
+Phone			:   09935455555
+Date			:   05-15-26
+
+ROOM DETAILS
+Room			:   Standard Room
+Room Number		:   102
+Days			:   3
+Room Fee		:   PHP 4500.00
+
+PACKAGE DETAILS
+Package Fee		:   PHP 0.00
+
+TOTAL			:   PHP 4500.00
+Discount		:   N/A
+Discount Deduction	:   PHP 0.00
+
+OUTSTANDING BALANCE	:   PHP 4500.00

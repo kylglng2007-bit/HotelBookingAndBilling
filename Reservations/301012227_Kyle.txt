@@ -1,0 +1,20 @@
+======== ONII-CHAN'S HOTEL CUSTOMER RECEIPT =======
+CUSTOMER DETAILS
+Name			:   Kyle
+Phone			:   09999999999
+Date			:   01-22-27
+
+ROOM DETAILS
+Room			:   Suite Room
+Room Number		:   301
+Days			:   15
+Room Fee		:   PHP 75000.00
+
+PACKAGE DETAILS
+Package Fee		:   PHP 0.00
+
+TOTAL			:   PHP 75000.00
+Discount		:   N/A
+Discount Deduction	:   PHP 0.00
+
+OUTSTANDING BALANCE	:   PHP 75000.00
